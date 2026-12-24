@@ -11,8 +11,9 @@
 3. Entra con tu usuario y contraseña de la guardería. La primera vez necesita internet.
 
 ## En la PC
-1. Descarga el instalador y ábrelo.
-2. Si Windows muestra una advertencia azul: **Más información → Ejecutar de todas formas**.
-3. Si la PC todavía no está conectada a la base, hazlo en **Configuración** antes de crear usuarios.
+1. Si el programa está abierto, ciérralo.
+2. Descarga el instalador y ábrelo (no hace falta desinstalar el anterior).
+3. Si Windows muestra una advertencia azul: **Más información → Ejecutar de todas formas**.
+4. Entra con tu usuario y contraseña de la guardería. La primera vez necesita internet.
 
 Las mejoras llegan solas: no hace falta volver a descargar.
